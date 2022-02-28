@@ -1,4 +1,5 @@
-## Quick Start
+## Create Monitor
+
 Follow the steps in this section to create Azure Monitor for SAP solutions resource. Going forward, older version of the product will be referred to as Azure Monitor for SAP Solutions (classic) or AMS (classic)
 
 1. Sign in to the [Azure portal](https://portal.azure.com/).
@@ -39,4 +40,4 @@ _Please note__:_ Your selection (enable/disable) for route-all during AMS create
 
 If you are a new customer, this is optional for you. If you want to use an existing log analytics workspace, check this box. If you do not select this option, a new log analytics workspace will be created for you as part of AMS deployment.
 
-1. **(Optional) Managed resource group name:** A managed resource group is created as part of AMS deployment. You can choose a name for this managed resource group. Once a name is given it cannot be renamed. You can choose to keep this blank, in this case AMS will pick a name for managed resource group in the format sapmonrg-xxxxxxxx.
+**(Optional) Managed resource group name:** A managed resource group is created as part of AMS deployment. You can choose a name for this managed resource group. Once a name is given it cannot be renamed. You can choose to keep this blank, in this case AMS will pick a name for managed resource group in the format sapmonrg-xxxxxxxx.
