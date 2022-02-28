@@ -79,7 +79,7 @@ It is critical that the sapstartsrv service is restarted on each instance of the
 6. Host file Entries- In case the SAP system is using virtual hostnames, enter the host file mappings, each comma separated, in the format [IP HOSTNAME FQDN].
  For example: 192.X.X.X sapservername sapservername.contoso.com,192.X.X.X sapservername2 sapservername2.contoso.com.
 
-
+# HANA Provider
 
 ## Add SAP HANA Provider Steps (Using Portal UI):
 
