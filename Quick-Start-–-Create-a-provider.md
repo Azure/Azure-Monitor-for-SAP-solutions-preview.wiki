@@ -81,7 +81,7 @@ It is critical that the sapstartsrv service is restarted on each instance of the
 
 
 
-## **Add SAP HANA Provider Steps (Using Portal UI):**
+## Add SAP HANA Provider Steps (Using Portal UI):
 
 1. Click on the Providers Tab in the left column of the AMS Resource Page, then click on &quot;Add&quot; button to go to the &quot;Add Provider&quot; Page
 
