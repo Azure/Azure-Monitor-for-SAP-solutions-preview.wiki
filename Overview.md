@@ -1,5 +1,3 @@
-# Overview
-
 ## What is Azure Monitor for SAP solutions?
 
 Azure Monitor for SAP Solutions _**(AMS)**_ is an Azure-native monitoring product for anyone running their SAP landscapes on Azure. It works with both SAP on Azure Virtual Machines and SAP on Azure Large Instances.
