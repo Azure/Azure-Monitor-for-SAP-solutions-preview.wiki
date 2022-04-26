@@ -8,6 +8,7 @@
 
 #### Recommended actions
 Please open a support ticket from Azure portal and request for following Azure functions configuration: sku name name": "EP1", tier: "ElasticPremium", size: "EP1", family: "EP", capacity: 1. Wait to receive the capacity and then re-deploy AMS. 
+
 <img width="561" alt="image" src="https://user-images.githubusercontent.com/33844181/165194224-a4b2d283-4bb0-4b21-8efb-5c5b985a5c2d.png">
 
 
