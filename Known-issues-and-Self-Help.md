@@ -45,7 +45,7 @@ Please use https://aka.ms/amsprod.
 
 
 
-## Not able to delete Azure Monitor Alerts 
+## Delete alerts in Azure Monitor for SAP solutions
 
 #### Recommended actions
 To solve this issue, please follow the steps:
