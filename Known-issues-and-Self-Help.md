@@ -32,7 +32,7 @@ Please open a support ticket from Azure portal and request for following Azure f
 <img width="561" alt="image" src="https://user-images.githubusercontent.com/33844181/165194224-a4b2d283-4bb0-4b21-8efb-5c5b985a5c2d.png">
 
 
-## Cannot find new version of Azure Monitor for SAP solutions.  
+## Cannot find Azure Monitor for SAP solutions in portal  
 
 #### Problem replication  
 <img width="773" alt="image" src="https://user-images.githubusercontent.com/33844181/162500982-ce628a58-b778-44f3-b50b-4d30fc2590c9.png">
