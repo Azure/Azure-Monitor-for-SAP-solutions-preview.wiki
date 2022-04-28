@@ -22,3 +22,13 @@ Please open a support ticket from Azure portal and request for following Azure f
 Please use https://aka.ms/amsprod.
 
 <img width="560" alt="image" src="https://user-images.githubusercontent.com/33844181/162501250-a9d3088d-1f53-4a96-8f72-2b4a7b9a2424.png">
+
+
+
+## Issue 4. Not able to delete Azure Monitor Alerts 
+
+#### Recommended actions
+To solve this issue, please follow the steps:
+* Go to the resource group for AMS,
+* Then in the left panel select "Locks".
+* On this page remove the lock, to remove this lock you might require contributor or Admin access to subscription. After this step, you will be        able to remove the alert rule.
