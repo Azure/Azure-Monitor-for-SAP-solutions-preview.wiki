@@ -11,6 +11,17 @@ Most likely you are using private DNS in your environemnt therefore you need to 
 
 
 
+## sapHanaConnectionFailed
+
+#### Sample error message
+Failed to create provider <provider name> for <server name>. Error: The provider settings validation operation has failed with code 'sapHanaConnectionFailed'. Possible Causes: The operation failed with error: 'Connection to SAP HANA Failed.'. Recommended Action: 'Please Update connection settings.'.
+
+#### Recommended actions
+Check port number, to do so please log into HANA and execute this command: SELECT DISTINCT (sql_port) FROM SYS.M_SERVICES WHERE SQL_PORT > 0.
+Check HANA username and password. To resolve please recrate SAP HANA provider by using correct values of port, tenant, username and password. 
+
+
+
 ## Azure functions quota unavailable 
 
 #### Sample error message
