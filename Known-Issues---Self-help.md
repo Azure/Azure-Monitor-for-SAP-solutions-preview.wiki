@@ -1,4 +1,3 @@
-# Currently known issues in AMS
 
 ## SoapAPIValidationFailed 
 
