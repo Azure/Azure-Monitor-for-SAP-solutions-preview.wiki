@@ -6,7 +6,7 @@ Failed to create provider ('provider name') for ('server name'). Error: The prov
 
 #### Recommended actions
 Validate whether you are able to reach the host by typing this on web browser: https://<IP>:50014/?wsdl, https://<shortname>:50014/?wsdl, https://<FQDN>:50014/?wsdl. 
-Most likely you are using private DNS in your environemnt therefore you need to use FQDN. To resolve please recrate SAP NetWeaver provider by using FQDN.
+Most likely you are using private DNS in your environment therefore you need to use FQDN. To resolve please recrate SAP NetWeaver provider by using FQDN.
 
 
 
