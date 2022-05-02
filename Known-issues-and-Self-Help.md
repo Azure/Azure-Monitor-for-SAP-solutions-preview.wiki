@@ -1,3 +1,11 @@
+## InvalidResourceType
+
+#### Sample error message
+The resource type could not be found in the namespace 'Microsoft.Workloads' for api version '2021-12-01-preview'.
+
+#### Recommended actions
+Your subscription needs to be included in allowed-list for AMS private preview program. Please reach out to your Microsoft contact.
+
 ## sapHanaConnectionFailed
 
 #### Sample error message
