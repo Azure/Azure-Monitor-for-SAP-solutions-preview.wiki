@@ -1,15 +1,3 @@
-
-## SoapAPIValidationFailed 
-
-#### Sample error message
-Failed to create provider ('provider name') for ('server name'). Error: The provider settings validation operation has failed with code 'SoapAPIValidationFailed'. Possible Causes: The operation failed with error: 'Unable to reach the hostname: ('host name'). Error occurred while validating SOAP client API calls for SAP system.'. Recommended Action: 'Please check the input hostname, instance number, and host file entries. Ensure that the SOAP web service methods are unprotected correctly.'.
-
-#### Recommended actions
-Validate whether you are able to reach the host by typing this on web browser: https://<IP>:50014/?wsdl, https://<shortname>:50014/?wsdl, https://<FQDN>:50014/?wsdl. 
-Most likely you are using private DNS in your environment therefore you need to use FQDN. To resolve please recrate SAP NetWeaver provider by using FQDN.
-
-
-
 ## sapHanaConnectionFailed
 
 #### Sample error message
