@@ -4,7 +4,7 @@
 The resource type could not be found in the namespace 'Microsoft.Workloads' for api version '2021-12-01-preview'.
 
 #### Recommended actions
-Your subscription needs to be included in allowed-list for AMS private preview program. Please reach out to your Microsoft contact.
+Please ensure you have registered the resource provider 'Microsoft.Workloads' for your subscription. If issue still persists, your subscription may need to be included in allowed-list for AMS private preview program. Please reach out to your Microsoft contact.
 
 ## sapHanaConnectionFailed
 
