@@ -1,9 +1,10 @@
-Following versions are supported in AMS
+The following versions are supported in AMS
 
 ### SAP HANA
 SAP HANA 2.0
 
 ### SAP Application (NetWeaver)
-TBD
+* SAP NetWeaver SOAP - NetWeaver 7.0 
+* SAP NetWeaver RFC - STPI for SMON capability the version for ST-PI must be >= SAPK-74005INSTPI
 
 
