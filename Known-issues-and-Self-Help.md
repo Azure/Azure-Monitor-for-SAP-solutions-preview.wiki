@@ -15,7 +15,31 @@ Failed to create provider ('provider name') for ('server name'). Error: The prov
 Check port number, to do so please log into HANA and execute this command: SELECT DISTINCT (sql_port) FROM SYS.M_SERVICES WHERE SQL_PORT > 0.
 Check HANA username and password. To resolve please recrate SAP HANA provider by using correct values of port, tenant, username and password. 
 
+## HANA Provider Failed due to connection Time out
 
+The provider settings validation operation has failed with code 'SapHanaConnectionFailed'.
+
+#### Possible Causes: 
+The operation failed with the error: 'Connection to SAP HANA Failed.'.
+
+#### Recommended Action: 
+'Please Update connection settings.'Check for the SQL Port is correctly provided and the ports are open in the NSG.
+
+Command to check SQL Port - Login to HANA SQL and run the query "SELECT DISTINCT(sql_port) FROM SYS.M_SERVICES WHERE SQL_PORT > 0"
+
+## Unable to reach hostname
+
+The provider settings validation operation has failed with code 'SoapAPIValidationFailed'.
+#### Possible Causes: 
+The operation failed with the error: 'Unable to reach the hostname: XXX.YYY.ZZZ. Error occurred while validating SOAP client API calls for SAP system.'.
+
+#### Recommended Action: 
+'Please check the input hostname, instance number, and host file entries. Ensure that the SOAP web service methods are unprotected correctly.'.
+
+#### Solution: 
+Check the hostfile entries it has IP FQDN HOSTNAME and ports are open in the NSG
+
+5XX13 and 5XX14 (where XX with instance no)
 
 ## Azure functions quota unavailable 
 
