@@ -1,4 +1,4 @@
-The following versions are supported in AMS
+The following versions are supported in Azure Monitor for SAP solutions
 
 ### SAP HANA
 * SAP HANA 2.0
