@@ -14,5 +14,5 @@ The following versions are supported in AMS
 * Microsoft SQL Server > 2014
 
 ### High-availability (pacemaker) cluster
-* SLES for SAP > 12 SP3+ 
+* SLES for SAP > 12 SP3
 * RHEL > 8.2
