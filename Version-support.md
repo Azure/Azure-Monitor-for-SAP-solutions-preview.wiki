@@ -1,7 +1,7 @@
 The following versions are supported in AMS
 
 ### SAP HANA
-SAP HANA 2.0
+* SAP HANA 2.0
 
 ### SAP Application (NetWeaver)
 * SAP NetWeaver SOAP - NetWeaver 7.0 
