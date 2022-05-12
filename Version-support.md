@@ -8,4 +8,7 @@ The following versions are supported in AMS
 * SAP NetWeaver RFC - STPI for SMON capability the version for ST-PI must be >= SAPK-74005INSTPI
 
 ### IBM Db2
-* IBM Db2 10.5+
+* IBM Db2 LUW Version 10.5+
+
+### Microsoft SQL Server
+* Microsoft SQL Server 2014+
