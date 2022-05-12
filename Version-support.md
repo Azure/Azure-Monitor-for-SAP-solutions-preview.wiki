@@ -7,4 +7,5 @@ SAP HANA 2.0
 * SAP NetWeaver SOAP - NetWeaver 7.0 
 * SAP NetWeaver RFC - STPI for SMON capability the version for ST-PI must be >= SAPK-74005INSTPI
 
-
+### IBM Db2
+* IBM Db2 10.5+
