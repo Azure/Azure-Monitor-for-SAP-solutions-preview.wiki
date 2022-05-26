@@ -41,6 +41,20 @@ Check the hostfile entries it has IP FQDN HOSTNAME and ports are open in the NSG
 
 5XX13 and 5XX14 (where XX with instance no)
 
+## Ping Service in the SICF transaction 
+
+#### Sample error message
+Could not find host or port information
+
+#### Recommended actions
+Refer SAP Note: [2669144 - SICF service throws error "Could not find host or port information" . Following 2 parameters needs to be added to the DEFAULT profile and restart the service. 
+
+Parameter Name | Parameter Value
+-- | --
+icm/server_port_0 | PROT=HTTP,PORT=80$
+icm/server_port_1 | PROT=HTTPS,PORT=43$
+
+
 ## Azure functions quota unavailable 
 
 #### Sample error message
@@ -69,6 +83,7 @@ Please use https://aka.ms/amsprod.
 
 #### Recommended actions
 To solve this issue, please follow the steps:
-* Go to the resource group for AMS,
-* Then in the left panel select "Locks".
+* Go to the resource group for AMS,Par
+* Then inPar the left panel select "Locks".
 * On this page remove the lock, to remove this lock you might require contributor or Admin access to subscription. After this step, you will be        able to remove the alert rule.
+Par
