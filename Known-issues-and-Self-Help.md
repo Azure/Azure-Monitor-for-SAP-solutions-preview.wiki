@@ -38,6 +38,7 @@ The operation failed with the error: 'Unable to reach the hostname: XXX.YYY.ZZZ.
 
 #### Solution: 
 Check the hostfile entries it has IP FQDN HOSTNAME and ports are open in the NSG
+Check the application server field also contains FQDN
 
 5XX13 and 5XX14 (where XX with instance no)
 
