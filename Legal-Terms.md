@@ -15,4 +15,4 @@ The PREVIEW will deploy Azure services and resources to build the PREVIEW enviro
 As part of setting up Azure Monitor for SAP solutions, you consent that the service i.e. Azure Monitor for SAP solutions will create a Managed Resource group in the subscription that you have selected for deployment. Azure Monitor for SAP solutions (App ID: Azure SAP Workloads Management) will assume the role of Contributor at a scope of Resource Group or Subscription (based on the scope you choose to provide access on) to be able to create the Managed RG. 
 
 If your SAP app location/region is in the US geography, the resources related to the Azure Monitor for SAP solutions service i.e. the managed RG etc. will be deployed in the East US region.
-If your SAP app location/region is in the Europe geography, the resources related to the Azure Center for SAP solutions service i.e. the managed RG will be deployed in the North Europe region.
+If your SAP app location/region is in the Europe geography, the resources related to the Azure Monitor for SAP solutions service i.e. the managed RG will be deployed in the North Europe region.
