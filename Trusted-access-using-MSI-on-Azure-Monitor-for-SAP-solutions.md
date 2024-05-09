@@ -11,19 +11,27 @@ To use the trusted access using MSI feature, you need to meet the following prer
 * Login to the Azure portal using the above link and create a new Azure Monitor for SAP solutions resource.
 * Fill in the required fields, such as the name, description etc.
 * Under the Identity section, select Enable System Assigned Managed Identity.
+![image](https://github.com/Azure/Azure-Monitor-for-SAP-solutions-preview/assets/11134463/8e0ced96-faae-45da-a8c9-13a98ccd76a5)
+
 * Click on Save to create the monitor instance.
 * Migrate to Dedicated app service plan: [Follow steps here](https://github.com/Azure/Azure-Monitor-for-SAP-solutions-preview/wiki/_new#_Cost_optimization_using)
 * Create all the providers that are needed.
+
 # Steps to follow for existing AMS
 * Use this link https://aka.ms/amsdedicatedskuandmsi Log in to the Azure portal and navigate to your Azure Monitor for SAP solutions resource.
 * Add Microsoft.KeyVault and Microsoft.Storage service endpoints to AMS Subnet. Refer [Tutorial: Restrict access to PaaS resources with service endpoints - Azure portal | Microsoft Learn](https://learn.microsoft.com/en-us/azure/virtual-network/tutorial-restrict-network-access-to-resources)
 * Go to the identity tab and enable the system assigned identity and wait for the operation to complete and monitor should be in succeeded state after the operation.
+![image](https://github.com/Azure/Azure-Monitor-for-SAP-solutions-preview/assets/11134463/45e1c1ec-7f85-4508-bba9-8c121901fcd4)
+
 *  This step will automatically enable private end points for keyvault. To enable private endpoints for storage accounts, [follow the steps provided](https://github.com/Azure/Azure-Monitor-for-SAP-solutions-preview/wiki/_new#_Disable_public_access).
-## Troubleshooting: -
+
+## Troubleshooting
 * In case during assigning an identity to existing monitor if operation is not succeeded and monitor is in failed state.
 * Please check if following service endpoints are added to AMS subnet and add them.Microsoft.KeyVault and Microsoft.Storage [Tutorial: Restrict access to PaaS resources with service endpoints - Azure portal | Microsoft Learn](https://learn.microsoft.com/en-us/azure/virtual-network/tutorial-restrict-network-access-to-resources)
 * Go to identity tab.
 * Disable and save the identity and then enable and save the identity.
+![Picture11](https://github.com/Azure/Azure-Monitor-for-SAP-solutions-preview/assets/11134463/55cc3546-78e1-411f-a34d-c1e3035b3134)
+
  
 # Disable public access
 * After the above steps navigate to Managed resource group from the overview page of AMS.
@@ -32,7 +40,8 @@ To use the trusted access using MSI feature, you need to meet the following prer
 * Ensure that “Allow Azure services on the trusted services list to access this storage account.” Option is selected.
 * Save the details.
 * Public access for the keyvault is disabled while assigning the identity from the service side.
- 
+![image](https://github.com/Azure/Azure-Monitor-for-SAP-solutions-preview/assets/11134463/93e41603-59b6-4300-af3b-1330451f1b51)
+
 
 # Disable Identity on existing AMS
 * Navigate to Managed resource group from the overview page of AMS.
